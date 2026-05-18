@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>基于AI大模型的智能旅行助手 - reveal.js 风格演示</title>
+  <style>
+    /* ===========================================
+       VIEWPORT FITTING: MANDATORY BASE STYLES
+       =========================================== */
+    html, body {
+      height: 100%;
+      overflow-x: hidden;
+      margin: 0;
+      background: #f8f4ea;
+    }
+    html {
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: "Microsoft YaHei", "DengXian", sans-serif;
+    }
+    .reveal {
+      width: 100vw;
+      min-height: 100vh;
+    }
+    .slides {
+      width: 100%;
+    }
+    .slide {
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background: #f8f4ea;
+    }
+    .slide-stage {
+      position: relative;
+      width: 100vw;
+      height: min(100vh, 56.25vw);
+      max-height: 100vh;
+      max-width: calc(100vh * 16 / 9);
+      aspect-ratio: 16 / 9;
+      margin: auto;
+      overflow: hidden;
+      background: #f8f4ea;
+      box-shadow: 0 18px 48px rgba(17, 48, 74, 0.18);
+    }
+    .layer {
+      position: absolute;
+      object-fit: fill;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .progress {
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 5px;
+      z-index: 20;
+      background: rgba(255,255,255,.45);
+    }
+    .progress span {
+      display: block;
+      height: 100%;
+      width: 10%;
+      background: linear-gradient(90deg, #31a7a0, #1e78b7);
+      transition: width 260ms ease;
+    }
+    .nav {
+      position: fixed;
+      right: 22px;
+      bottom: 18px;
+      z-index: 21;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.72);
+      backdrop-filter: blur(12px);
+      color: #11304a;
+      font-size: 13px;
+      box-shadow: 0 8px 24px rgba(17,48,74,.12);
+    }
+    .nav button {
+      border: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: #eaf8f6;
+      color: #157b78;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .slide .layer {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 420ms ease, transform 420ms ease;
+    }
+    .slide.active .layer {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (max-width: 600px) {
+      .nav {
+        right: 10px;
+        bottom: 10px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.2s !important;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+    @media print {
+      html, body {
+        background: #fff;
+      }
+      .slide {
+        page-break-after: always;
+      }
+      .nav, .progress {
+        display: none;
+      }
+      .slide-stage {
+        width: 100vw;
+        height: 56.25vw;
+        box-shadow: none;
+      }
+      .slide .layer {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="reveal" aria-label="基于AI大模型的智能旅行助手答辩演示">
+    <div class="slides">
+      <section class="slide" data-index="1" aria-label="第1页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_01_background.png" alt="slide 1 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_01_title.png" alt="slide 1 layer" style="left:7.3958%;top:23.1481%;width:54.1667%;height:27.7778%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_01_cover_visual.png" alt="slide 1 layer" style="left:46.8750%;top:36.1111%;width:45.8333%;height:45.3704%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_01_info_card.png" alt="slide 1 layer" style="left:7.8125%;top:61.1111%;width:31.7708%;height:25.0000%;">
+  </div>
+</section><section class="slide" data-index="2" aria-label="第2页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_background.png" alt="slide 2 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_title.png" alt="slide 2 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_card_1.png" alt="slide 2 layer" style="left:5.9896%;top:68.5185%;width:26.0417%;height:24.5370%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_card_2.png" alt="slide 2 layer" style="left:36.4583%;top:68.5185%;width:26.0417%;height:24.5370%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_card_3.png" alt="slide 2 layer" style="left:66.9271%;top:68.5185%;width:26.0417%;height:24.5370%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_visual.png" alt="slide 2 layer" style="left:24.4792%;top:28.7037%;width:51.0417%;height:33.3333%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_pill_1.png" alt="slide 2 layer" style="left:5.9896%;top:93.7037%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_pill_2.png" alt="slide 2 layer" style="left:14.3229%;top:93.7037%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_pill_3.png" alt="slide 2 layer" style="left:21.4583%;top:93.7037%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_02_pill_4.png" alt="slide 2 layer" style="left:27.6042%;top:93.7037%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="3" aria-label="第3页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_background.png" alt="slide 3 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_title.png" alt="slide 3 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_card_1.png" alt="slide 3 layer" style="left:5.7292%;top:27.7778%;width:28.9062%;height:23.1481%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_card_2.png" alt="slide 3 layer" style="left:5.7292%;top:56.4815%;width:28.9062%;height:23.1481%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_visual.png" alt="slide 3 layer" style="left:42.7083%;top:28.7037%;width:51.0417%;height:56.4815%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_pill_1.png" alt="slide 3 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_pill_2.png" alt="slide 3 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_pill_3.png" alt="slide 3 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_03_pill_4.png" alt="slide 3 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="4" aria-label="第4页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_background.png" alt="slide 4 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_title.png" alt="slide 4 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_card_1.png" alt="slide 4 layer" style="left:5.7292%;top:28.2407%;width:31.7708%;height:31.0185%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_visual.png" alt="slide 4 layer" style="left:46.6146%;top:25.7407%;width:42.7083%;height:57.4074%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_pill_1.png" alt="slide 4 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_pill_2.png" alt="slide 4 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_pill_3.png" alt="slide 4 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_04_pill_4.png" alt="slide 4 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="5" aria-label="第5页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_background.png" alt="slide 5 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_title.png" alt="slide 5 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_card_1.png" alt="slide 5 layer" style="left:5.7292%;top:28.2407%;width:31.7708%;height:31.0185%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_visual.png" alt="slide 5 layer" style="left:41.1458%;top:27.4074%;width:51.0417%;height:56.4815%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_pill_1.png" alt="slide 5 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_pill_2.png" alt="slide 5 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_pill_3.png" alt="slide 5 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_05_pill_4.png" alt="slide 5 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="6" aria-label="第6页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_background.png" alt="slide 6 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_title.png" alt="slide 6 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_card_1.png" alt="slide 6 layer" style="left:5.7292%;top:28.2407%;width:31.7708%;height:31.0185%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_visual.png" alt="slide 6 layer" style="left:41.1458%;top:31.4815%;width:51.0417%;height:50.9259%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_pill_1.png" alt="slide 6 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_pill_2.png" alt="slide 6 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_pill_3.png" alt="slide 6 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_06_pill_4.png" alt="slide 6 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="7" aria-label="第7页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_background.png" alt="slide 7 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_title.png" alt="slide 7 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_card_1.png" alt="slide 7 layer" style="left:5.7292%;top:28.2407%;width:31.7708%;height:31.0185%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_visual.png" alt="slide 7 layer" style="left:42.7083%;top:29.8148%;width:48.4375%;height:53.2407%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_pill_1.png" alt="slide 7 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_pill_2.png" alt="slide 7 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_pill_3.png" alt="slide 7 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_07_pill_4.png" alt="slide 7 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="8" aria-label="第8页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_background.png" alt="slide 8 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_title.png" alt="slide 8 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_card_1.png" alt="slide 8 layer" style="left:5.7292%;top:28.2407%;width:31.7708%;height:31.0185%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_visual.png" alt="slide 8 layer" style="left:40.1042%;top:31.0185%;width:54.1667%;height:51.8519%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_pill_1.png" alt="slide 8 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_pill_2.png" alt="slide 8 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_pill_3.png" alt="slide 8 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_08_pill_4.png" alt="slide 8 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="9" aria-label="第9页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_background.png" alt="slide 9 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_title.png" alt="slide 9 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_card_1.png" alt="slide 9 layer" style="left:5.7292%;top:28.2407%;width:31.7708%;height:31.0185%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_visual.png" alt="slide 9 layer" style="left:40.6250%;top:27.7778%;width:52.6042%;height:54.6296%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_pill_1.png" alt="slide 9 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_pill_2.png" alt="slide 9 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_pill_3.png" alt="slide 9 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_09_pill_4.png" alt="slide 9 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section><section class="slide" data-index="10" aria-label="第10页">
+  <div class="slide-stage">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_background.png" alt="slide 10 layer" style="left:0.0000%;top:0.0000%;width:100.0000%;height:100.0000%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_title.png" alt="slide 10 layer" style="left:5.4688%;top:6.8519%;width:78.1250%;height:13.8889%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_card_1.png" alt="slide 10 layer" style="left:5.7292%;top:28.2407%;width:31.7708%;height:27.7778%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_visual.png" alt="slide 10 layer" style="left:42.9688%;top:33.3333%;width:48.4375%;height:46.2963%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_pill_1.png" alt="slide 10 layer" style="left:5.9896%;top:87.5000%;width:7.1875%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_pill_2.png" alt="slide 10 layer" style="left:14.3229%;top:87.5000%;width:5.9896%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_pill_3.png" alt="slide 10 layer" style="left:21.4583%;top:87.5000%;width:5.0000%;height:4.4444%;">
+    <img class="layer" src="../pptx_assets/style2_ai_travel/slide_10_pill_4.png" alt="slide 10 layer" style="left:27.6042%;top:87.5000%;width:7.0833%;height:4.4444%;">
+  </div>
+</section>
+    </div>
+  </main>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <nav class="nav" aria-label="slide navigation">
+    <button id="prev" type="button" aria-label="上一页">‹</button>
+    <span id="counter">1 / 10</span>
+    <button id="next" type="button" aria-label="下一页">›</button>
+  </nav>
+  <script>
+    class Presentation {
+      constructor() {
+        this.slides = Array.from(document.querySelectorAll('.slide'));
+        this.index = 0;
+        this.progress = document.getElementById('progress-bar');
+        this.counter = document.getElementById('counter');
+        this.bind();
+        this.activate(0, false);
+      }
+      bind() {
+        document.getElementById('prev').addEventListener('click', () => this.go(-1));
+        document.getElementById('next').addEventListener('click', () => this.go(1));
+        window.addEventListener('keydown', (event) => {
+          if (['ArrowRight', 'PageDown', ' '].includes(event.key)) this.go(1);
+          if (['ArrowLeft', 'PageUp'].includes(event.key)) this.go(-1);
+          if (event.key === 'Home') this.activate(0);
+          if (event.key === 'End') this.activate(this.slides.length - 1);
+        });
+        let wheelLock = false;
+        window.addEventListener('wheel', (event) => {
+          if (wheelLock || Math.abs(event.deltaY) < 12) return;
+          wheelLock = true;
+          this.go(event.deltaY > 0 ? 1 : -1);
+          setTimeout(() => wheelLock = false, 420);
+        }, { passive: true });
+        let startX = 0;
+        window.addEventListener('touchstart', (event) => startX = event.touches[0].clientX, { passive: true });
+        window.addEventListener('touchend', (event) => {
+          const dx = event.changedTouches[0].clientX - startX;
+          if (Math.abs(dx) > 45) this.go(dx < 0 ? 1 : -1);
+        }, { passive: true });
+      }
+      activate(next, scroll = true) {
+        this.index = Math.max(0, Math.min(next, this.slides.length - 1));
+        this.slides.forEach((slide, i) => slide.classList.toggle('active', i === this.index));
+        this.progress.style.width = `${((this.index + 1) / this.slides.length) * 100}%`;
+        this.counter.textContent = `${this.index + 1} / ${this.slides.length}`;
+        if (scroll) this.slides[this.index].scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      go(delta) {
+        this.activate(this.index + delta);
+      }
+    }
+    new Presentation();
+  </script>
+</body>
+</html>

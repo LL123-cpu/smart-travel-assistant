@@ -1,0 +1,67 @@
+2026-05-13 15:39:33,563 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 15:39:33,571 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 15:39:38,127 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 15:39:38,134 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 15:40:12,304 - travel_kb - INFO - 收到聊天请求: 我想去北京旅行，帮我推荐几个景点
+2026-05-13 15:40:36,673 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 15:41:16,230 - travel_kb - INFO - 收到聊天请求:   
+                请作为专业的旅游百科助手，详细介绍一下景点【百望山森林公园】。  
+                请不要调用工具，直接利用你的百科知识回答。  
+                请严格使用以下Markdown格式进行输出（如果没有准确数据请合理估算或说明）：  
+                ### \U0001f4cd 景点简介  
+                (在此处输出大约150字左右的核心介绍，说明其地位和最大特色)  
+
+                ### \u2139\ufe0f 实用信息  
+                * **\U0001f30d 地理位置**：(省份、城市及具体位置)  
+                * **\u23f0 开放时间**：(常规开放时间，如 08:00 - 17:30)  
+                * **\u23f3 建议游玩**：(建议停留的时长，如 半天、1天)  
+                * **\U0001f3ab 门票参考**：(常规票价范围，说明旺季/淡季)  
+
+                ### \u2728 核心看点  
+                (列出3-4个该景点最核心、最值得体验的看点或区域，带上Emoji)  
+                
+2026-05-13 15:41:16,823 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 15:42:02,397 - travel_kb - INFO - 收到聊天请求: 请为我规划一份去【北京】的【3天】旅行行程。
+预算水平：舒适标准。
+旅行主题侧重：网红打卡。
+要求：
+1. 按天列出行程，每天包含上午、午餐、下午、晚餐/晚上四个部分。
+2. 推荐具体的景点名称和特色餐厅。
+3. 结合当地实际地理位置，路线要合理，不要绕路。
+4. 针对舒适标准预算给出相应的交通和住宿建议。
+2026-05-13 15:42:02,893 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 15:49:54,345 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 15:49:54,352 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 15:49:58,617 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 15:49:58,623 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 16:03:30,387 - travel_kb - INFO - 收到文档: 南京旅游攻略_3天2晚.pdf
+2026-05-13 16:03:31,533 - travel_kb - INFO - Chroma向量库初始化成功
+2026-05-13 16:03:32,154 - travel_kb - INFO - 文档存入成功，共 5 个片段
+2026-05-13 16:04:05,700 - travel_kb - INFO - 收到聊天请求: 帮我规划一下去南京旅游，三天两晚的旅行路线
+2026-05-13 16:04:06,141 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:07:18,497 - travel_kb - INFO - 收到聊天请求: 按照上传的南京旅游攻略，帮我生成一份去南京旅行的三天两晚的行程规划
+2026-05-13 16:07:19,140 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:36:51,040 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 16:36:51,047 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 16:36:51,651 - travel_kb - INFO - Chroma向量库初始化成功
+2026-05-13 16:44:21,428 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 16:44:21,435 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 16:44:25,802 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 16:44:25,809 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 16:45:25,506 - travel_kb - INFO - 收到聊天请求: 帮我生成一份南京旅行的三天两晚的旅游攻略
+2026-05-13 16:45:26,167 - travel_kb - INFO - Chroma向量库初始化成功
+2026-05-13 16:46:24,795 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:46:24,802 - travel_kb - INFO - 收到聊天请求: 
+帮我生成一份南京旅行的三天两晚的旅游攻略
+2026-05-13 16:47:23,285 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:57:01,294 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 16:57:01,300 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 16:57:05,669 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-13 16:57:05,676 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-13 16:57:27,605 - travel_kb - INFO - 收到聊天请求: 帮我生成一份南京旅行的三天两晚的旅游攻略
+2026-05-13 16:57:28,218 - travel_kb - INFO - Chroma向量库初始化成功
+2026-05-13 16:58:42,898 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:59:54,486 - travel_kb - INFO - 收到聊天请求: 帮我推荐一些去北京旅行的景点
+2026-05-13 17:00:28,067 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 17:00:46,745 - travel_kb - INFO - 收到文档: 南京旅游攻略_3天2晚.pdf
+2026-05-13 17:00:47,465 - travel_kb - INFO - 文档存入成功，共 5 个片段

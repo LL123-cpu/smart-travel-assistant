@@ -1,0 +1,8 @@
+-r requirements.txt
+chromadb
+dashscope
+docx2txt
+langchain-chroma
+mysql-connector-python
+pypdf
+unstructured

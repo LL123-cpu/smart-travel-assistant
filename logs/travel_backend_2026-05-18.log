@@ -1,0 +1,4 @@
+2026-05-18 14:38:51,439 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-18 14:38:51,446 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-05-18 14:38:55,861 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-05-18 14:38:55,868 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成

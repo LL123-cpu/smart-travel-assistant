@@ -1,0 +1,54 @@
+2026-04-19 00:05:49,478 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 00:05:49,486 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 00:11:21,215 - travel_kb - INFO - 收到聊天请求: ????????????3??????????
+2026-04-19 00:11:28,216 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:11:28,248 - travel_kb - INFO - 收到聊天请求: ??????????????2???????????????????????????????????????????????????????/??????????????????
+2026-04-19 00:11:34,879 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:11:36,041 - travel_kb - INFO - Chroma向量库初始化成功
+2026-04-19 00:11:49,514 - travel_kb - INFO - 收到聊天请求: 我想去北京旅游两天，推荐3个景点并简单说明理由
+2026-04-19 00:12:09,905 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:12:09,908 - travel_kb - INFO - 收到聊天请求: 请为我规划一份去【北京】的【2天】旅行行程。预算范围：舒适标准。旅行主题：自然风光、人文历史。请按天列出行程，每天包含上午、午餐、下午、晚餐/晚上四个部分，并补充交通与住宿建议。
+2026-04-19 00:12:10,230 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:12:54,561 - langchain_core.callbacks.manager - WARNING - Error in StdOutCallbackHandler.on_agent_finish callback: UnicodeEncodeError('gbk', '\x1b[32;1m\x1b[1;3m您好，旅行者！\U0001f33f  \r\n很高兴为您定制一份**2026年春季（4月下旬）北京2日深度游行程**——紧扣您偏好的 **自然风光 + 人文历史** 主题，并兼顾舒适体验与当季特色（此时北京春意正浓：玉兰盛放、海棠初绽、香山新绿初染，气温宜人，12–22℃左右，无沙尘困扰，是近年最佳赏春窗口期之一 \u2705）。\r\n\r\n---\r\n\r\n## \U0001f31f 行程总览\r\n- **时间**：2026年4月20日（周日）— 4月21日（周一）｜2天1晚  \r\n- **风格**：舒缓节奏 × 深度体验 × 景观+文化双线交融  \r\n- **住宿建议**：\U0001f4cd **什刹海/南锣鼓巷片区精品四合院民宿**（如「花间堂·京兆尹」或「隐世·后海」）  \r\n  - \u2705 理由：步行可达核心人文区，周边胡同静谧，春日垂柳拂檐；交通便利（近地铁6/8号线），且能感受老北京生活肌理。  \r\n  - \U0001f4b0 参考价：\xa5600–900/晚（含早，2026年春旺季合理区间）\r\n\r\n- **交通建议**：  \r\n  - 市内全程推荐「地铁+共享单车+步行」组合（北京地铁已全面覆盖，4月气候极适骑行）；  \r\n  - 打车/网约车作为备选（高峰时段避开长安街沿线即可）；  \r\n  - *不建议自驾*——核心区停车难、费用高（\xa530–50/小时），且削弱漫步体验。\r\n\r\n---\r\n\r\n## \U0001f4c5 Day 1（4月20日，周日）｜皇家园林 × 胡同春色  \r\n> *主题：从恢弘到烟火，感受帝都的尺度与温度*\r\n\r\n| 时间段 | 内容 | 亮点说明 |\r\n|--------|------|-----------|\r\n| **上午**<br>8:30–11:30 | \U0001f333 **颐和园·昆明湖东岸慢行线**<br>→ 东宫门入园 → 仁寿殿 → 昆明湖泛舟（手摇船，\xa580/40分钟）→ 铜牛 → 十七孔桥（晨光中拍倒影） | \u2705 4月下旬：西堤山桃谢幕，但**湖畔垂柳如烟、玉兰残韵犹存、湖面水鸟成群**；避开人流高峰，清晨光影绝美。<br>\u2705 推荐“非网红”视角：从文昌院旁小径上万寿山后山，俯瞰全景，人少景阔。 |\r\n| **午餐**<br>12:00–13:30 | \U0001f95f **「四季民福（颐和园店）」景观位**<br>→ 必点：烤鸭、贝勒烤肉、春笋炒腊肉（时令菜） | \U0001f31f 窗外即昆明湖，边吃边赏，春日阳光洒满餐桌；人均\xa5120–150，舒适不奢侈。 |\r\n| **下午**<br>14:00–17:00 | \U0001f3ee **什刹海三片联动漫游**<br>→ 银锭桥（打卡“银锭观山”）→ 烟袋斜街（轻逛文创小店）→ 后海北沿（宋庆龄故居+静心斋小憩）→ 沿湖骑行至荷花市场 | \u2705 此时**垂柳新绿、湖面微澜、白鹭掠水**；宋庆龄故居海棠正值盛花期（2026年预报花期：4.15–4.25）；静心斋为“园中之园”，江南风叠石理水，春意最浓处。<br>\u2705 共享单车环湖15分钟，轻松惬意。 |\r\n| **晚餐/晚上**<br>18:30–20:30 | \U0001f372 **「烤肉季」临河包间晚餐**<br>→ 老字号炙子烤肉 + 炸酱面 + 酸梅汤 | \U0001f31f 百年老店，临后海而建，窗下流水潺潺；春夜微凉，炭火炙烤滋滋作响，烟火气十足。饭后可沿湖散步听琴声，或选一家清吧小酌（推荐「野鸭岛」露台）。 |\r\n\r\n---\r\n\r\n## \U0001f4c5 Day 2（4月21日，周一）｜长城雄浑 × 山野清幽  \r\n> *主题：登高望远，刚柔并济，收束于自然哲思*\r\n\r\n| 时间段 | 内容 | 亮点说明 |\r\n|--------|------|-----------|\r\n| **上午**<br>8:00–11:30 | \U0001f3ef **慕田峪长城（10–14号敌楼精华段）**<br>→ 缆车上 → 徒步10→14号（平缓连贯，视野开阔）→ 14号敌楼远眺云海与山脊线 | \u2705 周一游客显著少于周末；4月下旬山花渐次开放（山桃、二月兰、丁香初绽），长城蜿蜒于苍翠山峦间，气势磅礴又不失春色。<br>\u2705 慕田峪比八达岭更原生态、绿化更好，且**2025年底新增“星空步道”夜间照明系统（仅限日间开放段）**，安全舒适。 |\r\n| **午餐**<br>12:00–13:15 | \U0001f958 **「慕田峪山庄」庭院午餐**<br>→ 山野菜饺子、栗子烧鸡、杏仁豆腐 | \U0001f31f 庄园依山而建，用餐露台直面长城；食材多取自本地，春日山野风味浓郁；人均\xa580–100。 |\r\n| **下午**<br>14:00–16:30 | \U0001f332 **红螺寺 + 红螺山浅徒步**<br>→ 进寺礼佛（千年古刹，竹林幽径）→ 登“御竹林”观景台 → 沿山腰步道缓行至“雌雄银杏”古树群 | \u2705 “南有普陀，北有红螺”——4月下旬：寺内**紫藤长廊初开，竹林新笋破土，古银杏尚披嫩芽，光影斑驳**；山道平缓（约1.5km），适合放松身心。<br>\u2705 远离喧嚣，禅意与自然交融，完美呼应“人文+自然”双主题。 |\r\n| **返程 & 晚餐**<br>17:00起 | \U0001f687 地铁S5线（怀密线）直达北京北站 → 换乘地铁回市区<br>→ 或预约接驳车直达酒店附近<br>**简餐推荐**：酒店附近「门框胡同百年卤煮」暖胃收尾 | \U0001f31f 怀密线2025年已升级为“京郊文旅专线”，车厢设观景窗+充电+免费WiFi，沿途山野春色尽收眼底，本身就是移动风景线。 |\r\n\r\n---\r\n\r\n## \U0001f338 特别提示（2026年春季专属）\r\n- \U0001f326\ufe0f **天气贴士**：4月下旬北京平均气温12–22℃，早晚微凉，建议“洋葱式穿衣”（T恤+薄衬衫+防风外套）；紫外线中等，需防晒霜+墨镜。\r\n- \U0001f3ab **预约提醒**：  \r\n  - 颐和园、慕田峪、红螺寺均需**提前1–3天在官方公众号预约（实名制）**，尤其慕田峪缆车票紧俏；  \r\n  - 什刹海区域无需预约，但宋庆龄故居需预约（免费，每日限流）。\r\n- \U0001f33f **自然彩蛋**：4月20日前后，**北京植物园桃花源、玉渊潭晚樱（关山樱）、奥林匹克森林公园湿地芦苇新绿**也值得顺路打卡（若时间充裕可替换Day2下午为奥森半日）。\r\n\r\n---\r\n\r\n如您需要：\r\n- \U0001f4c4 生成可打印的PDF版行程单（含地图标注+预约二维码）  \r\n- \U0001f9ed 定制带实时导航的高德/百度地图收藏路线  \r\n- \U0001f37d\ufe0f 更多符合预算的餐厅清单（含素食/亲子友好选项）  \r\n- \U0001f392 行前行李清单（含春季北京专属物品建议）  \r\n\r\n欢迎随时告诉我，我立刻为您准备！祝您在北京邂逅一个温柔而厚重的春天 \U0001f338\U0001f3ef\U0001f343  \r\n旅途愉快，期待您的分享！\u2728\x1b[0m', 20, 21, 'illegal multibyte sequence')
+2026-04-19 00:13:11,849 - travel_kb - INFO - 收到聊天请求: Plan a 2-day trip to Beijing. Answer in Chinese. Include morning, lunch, afternoon, and evening for each day, plus transportation and hotel suggestions.
+2026-04-19 00:14:06,760 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:14:06,762 - travel_kb - INFO - 收到聊天请求: Recommend 3 attractions for a two-day Beijing trip. Answer in Chinese and explain each reason briefly.
+2026-04-19 00:14:24,688 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:14:35,567 - travel_kb - INFO - 收到文档: case_upload.txt
+2026-04-19 00:14:35,784 - travel_kb - INFO - 文档存入成功，共 1 个片段
+2026-04-19 00:14:52,471 - travel_kb - INFO - 收到文档: case_upload_en.txt
+2026-04-19 00:14:52,707 - travel_kb - INFO - 文档存入成功，共 1 个片段
+2026-04-19 00:29:56,392 - travel_kb - INFO - 收到聊天请求: Recommend 3 attractions for a two-day Beijing trip. Answer in Chinese and explain each reason briefly.
+2026-04-19 00:30:16,939 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:30:17,243 - travel_kb - INFO - 收到聊天请求: Plan a 2-day trip to Beijing. Answer in Chinese. Include morning, lunch, afternoon, and evening for each day, plus transportation and hotel suggestions.
+2026-04-19 00:31:19,856 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:31:20,280 - travel_kb - INFO - 收到文档: case_upload_sample.txt
+2026-04-19 00:31:20,511 - travel_kb - INFO - 文档存入成功，共 1 个片段
+2026-04-19 00:33:40,454 - travel_kb - INFO - 收到聊天请求: Recommend 3 attractions for a two-day Beijing trip. Answer in Chinese and explain each reason briefly.
+2026-04-19 00:34:00,415 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:34:00,801 - travel_kb - INFO - 收到聊天请求: Plan a 2-day trip to Beijing. Answer in Chinese. Include morning, lunch, afternoon, and evening for each day, plus transportation and hotel suggestions.
+2026-04-19 00:34:54,920 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 00:34:55,471 - travel_kb - INFO - 收到文档: case_upload_sample.txt
+2026-04-19 00:34:55,705 - travel_kb - INFO - 文档存入成功，共 1 个片段
+2026-04-19 01:25:15,015 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 01:25:15,024 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 01:25:21,384 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 01:25:21,392 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 01:25:41,961 - travel_kb - INFO - 收到聊天请求: 我想去南京旅行
+2026-04-19 01:26:07,861 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 13:11:41,589 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 13:11:41,597 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 13:11:48,015 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 13:11:48,023 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 16:04:36,881 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 16:04:36,893 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 16:04:42,063 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 16:04:42,070 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 16:19:05,318 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 16:19:05,326 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 16:19:10,261 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 16:19:10,268 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 16:35:34,496 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 16:35:34,504 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
+2026-04-19 16:35:39,339 - travel_kb - INFO - MySQL数据库连接测试通过
+2026-04-19 16:35:39,346 - travel_kb - INFO - LangChain 旅行 Agent 初始化完成
